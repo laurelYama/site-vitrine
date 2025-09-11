@@ -1,0 +1,66 @@
+.vision-mission {
+  background: #fff;
+  padding: 80px 100px;
+}
+
+.vision h2 {
+  font-family: var(--avenir-font-family);
+  font-size: 34px;
+  margin-bottom: 30px;
+  color: #39434C;
+}
+
+.vision .accent {
+  display: inline-block;
+  width: 6px;
+  height: 24px;
+  background: var(--jaune);
+  margin-right: 10px;
+  vertical-align: middle;
+}
+
+.vision-grid {
+  display: flex;
+  flex-direction: column;
+}
+
+.vision-item {
+  display: flex;
+  height: 350px; /* chaque bloc carré */
+}
+
+.vision-item.reverse {
+  flex-direction: row-reverse; /* inversé */
+}
+
+/* Image */
+.vision-item .image {
+  flex: 1.14;                 /* moitié */
+  overflow: hidden;
+}
+.vision-item .image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;       /* image bien cadrée */
+}
+
+/* Texte */
+.vision-item .text {
+  flex: 1;                 /* moitié */
+  background: #BEDFFF;     /* bleu clair */
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.vision-item .text h3 {
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 15px;
+  color: #000;
+}
+.vision-item .text p {
+  font-size: 16px;
+  line-height: 1.5;
+  color: #333;
+}

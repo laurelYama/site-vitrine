@@ -1,0 +1,59 @@
+.religion {
+  background: #fff;
+  padding: 80px 100px;
+}
+
+.religion h2 {
+  font-family: var(--avenir-font-family);
+  font-size: 34px;
+  margin-bottom: 40px;
+  color: #39434C;
+}
+
+.religion .accent {
+  display: inline-block;
+  width: 6px;
+  height: 24px;
+  background: var(--jaune);
+  margin-right: 10px;
+  vertical-align: middle;
+}
+
+/* Grille */
+.religion-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 40px;
+}
+
+/* Carte */
+.religion-card {
+  position: relative;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+}
+
+.religion-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Overlay texte */
+.religion-card .overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  padding: 20px;
+  background: linear-gradient(to top, #39434C, rgba(57, 67, 76, 0)); /* Dégradé avec #39434C */
+  color: #fff;
+}
+
+.religion-card .overlay p {
+  font-size: 14px;
+  line-height: 1.5;
+}
+

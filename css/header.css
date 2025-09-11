@@ -1,0 +1,81 @@
+/* Header / Navbar */
+header {
+    background-color: var(--blanc);
+    padding: 20px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #ddd;
+}
+
+.brand img {
+    height: 60px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 35px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #000000;
+    font-family: var(--futura-font-family);
+    font-weight: 500;
+    font-size: 15px;
+    transition: color 0.3s;
+}
+
+nav ul li a:hover {
+    color: var(--vert);
+}
+
+/* Hero Section */
+.hero {
+  background: var(--bleu);
+  color: var(--blanc);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 50px;   /* moins d’espace interne */
+  text-align: center;
+  height: 500px;        /* fixe la hauteur du hero */
+}
+
+/* Image du Hero */
+.hero img {
+  max-width: 500px;   /* taille ajustée */
+  height: auto;
+  border-radius: 12px;
+  margin-right: 50px;
+  margin-bottom: 125px; /* espace entre l’image et le texte */
+}
+
+/* Texte du Hero */
+.hero-text h1 {
+  font-family: var(--avenir-font-family);
+  font-size: 100px;   /* encore grand mais équilibré */
+  font-weight: 700;
+  line-height: 0.8;   /* texte compact sans trop d’espace */
+}
+
+    /* Barre jaune après le hero */
+    .barre-jaune {
+      background: var(--jaune);
+      text-align: center;
+      padding: 12px;
+      font-size: 16px;
+      font-family: var(--avenir-font-family);
+      color: #5c6c7c;
+    }
+
+    .ellipse,
+    .ellipse-2 {
+      display: inline-block;  /* nécessaire */
+      width: 14px;
+      height: 14px;
+      background-color: #ffffff;
+      border-radius: 50%;
+      margin: 0 8px; /* petit espace avant/après */
+}

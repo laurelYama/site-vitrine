@@ -1,0 +1,149 @@
+.formations {
+  background: #fff;
+  padding: 80px 120px; /* espace à gauche et à droite */
+}
+
+.formations h2 {
+  font-family: var(--avenir-font-family);
+  font-size: 34px;
+  margin-bottom: 40px;
+  color: #39434C;
+}
+
+.formations .accent {
+  display: inline-block;
+  width: 6px;
+  height: 24px;
+  background: var(--jaune);
+  margin-right: 10px;
+  vertical-align: middle;
+}
+
+/* Grille avec espacement */
+.formations-grid {
+  display: flex;
+  gap: 40px;           /* espace entre chaque bloc */
+  min-height: 400px;
+  padding: 0 20px;     /* espace intérieur en plus */
+}
+
+
+.formation {
+  flex: 1;               /* chaque bloc a la même largeur par défaut */
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: flex 0.4s ease;  /* transition fluide largeur */
+  overflow: hidden;
+}
+
+/* Bloc actif prend plus d’espace */
+.formation.active {
+  flex: 2.5;  /* le bloc actif devient ~2,5 fois plus large */
+}
+
+/* Numéros géants */
+.formation span {
+  font-size: 200px;
+  font-weight: 700;
+  font-family: var(--futura-font-family);
+  color: #fff;
+  line-height: 1;
+  transition: opacity 0.3s;
+}
+
+/* Contenu caché par défaut */
+.formation .formation-content {
+  display: none;
+  flex-direction: column;
+  justify-content: center;
+  padding: 30px;
+  height: 100%;
+}
+
+/* Quand actif → cache le chiffre et montre contenu */
+.formation.active span {
+  display: none;
+}
+.formation.active .formation-content {
+  display: flex;
+}
+
+/* Couleurs */
+.formation.one   { background: #003615; }
+.formation.two   { background: #085F2B; }
+.formation.three { background: #077431; }
+.formation.four  { background: #018D36; }
+
+
+/* Bloc contenu (4) */
+.formation.four {
+  background: #018D36;
+  color: #fff;
+  padding: 50px 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+/* Blocs numéros (1,2,3,4 en mode réduit) */
+.formation.number span,
+.formation.four span {
+  font-size: 400px;        /* taille beaucoup plus grande */
+  font-weight: 400;
+  font-family: var(--futura-font-family);
+  color: #fff;
+  line-height: 1;
+  position: absolute;
+  bottom: -70px;           /* colle bien au bas */
+  left: 50px;               /* centré horizontalement */
+  transform: translateX(-50%);
+  pointer-events: none;    /* évite de bloquer le hover */
+}
+
+
+
+/* Participants */
+.participants {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.participants img {
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  border: 2px solid #fff;
+}
+
+.participants span {
+  font-size: 14px;
+  font-weight: 500;
+}
+
+/* Boutons */
+.actions {
+  display: flex;
+  gap: 15px;
+}
+
+.btn-yellow {
+  background: var(--jaune);
+  color: #000;
+  padding: 12px 18px;
+  border-radius: 30px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.btn-outline {
+  border: 2px solid #fff;
+  color: #fff;
+  padding: 12px 24px;
+  border-radius: 30px;
+  font-weight: 600;
+  text-decoration: none;
+}

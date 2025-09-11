@@ -1,0 +1,122 @@
+.engagement {
+  position: relative;
+  background: #1D4394; /* fond bleu foncé */
+  color: #fff;
+  padding: 80px 100px;
+  clip-path: polygon(0 6%, 100% 0, 100% 100%, 0 100%);
+  overflow: hidden;
+}
+
+.engagement h2 {
+  font-family: var(--avenir-font-family);
+  font-size: 34px;
+  margin-bottom: 10px;
+    color: #fff;
+}
+
+.engagement .accent {
+  display: inline-block;
+  width: 6px;
+  height: 24px;
+  background: var(--jaune);
+  margin-right: 10px;
+}
+
+.engagement-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+}
+
+/* Boîtes verticales pour flèches */
+.nav-box {
+  background: #91CCFF; /* bleu clair */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 50px;
+  height: 250px; /* grande barre verticale */
+  border-radius: 6px;
+}
+
+.nav-box.left {
+  order: 0;
+}
+
+.nav-box svg {
+  stroke: #fff;                /* flèches blanches */
+  transition: transform 0.3s;
+}
+
+.nav-box:hover {
+  background: var(--jaune);    /* fond devient jaune */
+}
+
+.nav-box.right {
+  order: 2;
+}
+
+.nav-arrow {
+  background: none;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.nav-arrow svg {
+  stroke: #ffffff;
+}
+
+/* Carrousel */
+.carousel {
+  flex: 1;
+  display: flex;
+  overflow: hidden;
+  position: relative;
+}
+
+.slide {
+  display: none;
+  flex: 1;
+  align-items: center;
+  gap: 30px;
+}
+
+.slide.active {
+  display: flex;
+}
+
+.slide img {
+  width: 500px;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+.slide .text {
+  max-width: 400px;
+}
+
+.slide h3 {
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.slide p {
+  font-size: 14px;
+  margin-bottom: 20px;
+  color: #ffffff;
+}
+
+.slide .btn {
+  display: inline-block;
+  background: var(--jaune);
+  color: #000;
+  padding: 12px 24px;
+  border-radius: 30px;
+  font-weight: 600;
+  text-decoration: none;
+}

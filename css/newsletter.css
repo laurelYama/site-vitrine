@@ -1,0 +1,62 @@
+.newsletter {
+  background: #085F2B; /* Vert foncé */
+  padding: 40px 20px;
+}
+
+.newsletter-container {
+  max-width: 800px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  color: #fff;
+  font-family: var(--avenir-font-family);
+}
+
+.newsletter .label {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.newsletter-form {
+  display: flex;
+  align-items: center;
+  background: #fff;
+  border-radius: 50px;
+  overflow: hidden;
+  padding: 4px 6px;
+}
+
+.newsletter-form input {
+  border: none;
+  outline: none;
+  padding: 12px 15px;
+  border-radius: 50px 0 0 50px;
+  font-size: 14px;
+  flex: 1;
+}
+
+.newsletter-btn {
+  background: #0081FE;       /* bleu de fond */
+  border: none;
+  border-radius: 50%;
+  width: 45px;               /* taille du bouton */
+  height: 45px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.newsletter-btn i {
+  color: #fff;               /* avion blanc */
+  font-size: 15px;           /* taille de l’icône */
+}
+
+.newsletter-btn:hover {
+  background: #018D36;       /* bleu foncé au hover */
+}
+
+

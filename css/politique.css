@@ -1,0 +1,121 @@
+.politique {
+  position: relative;
+  background: var(--bleu);
+  color: #fff;
+  padding: 80px 100px; /* plus de hauteur et largeur */
+  clip-path: polygon(0 0, 100% 0, 100% 85%, 0 100%); /* oblique plus prononcé */
+  min-height: 600px; /* force une hauteur minimale */
+}
+
+.politique h2 {
+  font-family: var(--avenir-font-family);
+  font-size: 36px;
+  margin-bottom: 50px;
+}
+
+.politique .accent {
+  display: inline-block;
+  width: 6px;
+  height: 24px;
+  background: var(--jaune);
+  margin-right: 10px;
+}
+
+.politique-content {
+  display: flex;
+  gap: 100px;              /* espace entre timeline et slides */
+  align-items: flex-start;
+  min-height: 450px;
+}
+
+.politique .timeline {
+  flex: 0 0 300px;       /* colonne plus large */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+}
+
+.politique .timeline ul {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.politique .timeline .year {
+  font-size: 56px;       /* années normales plus grandes */
+  color: rgba(255, 255, 255, 0.6);
+  transition: all 0.3s ease;
+}
+
+.politique .timeline .year.active {
+  font-size: 84px;       /* année active encore plus grande */
+  font-weight: 800;
+  color: #fff;
+}
+.politique .slide {
+  display: none;
+}
+
+.politique .slide.active {
+  display: block;
+}
+
+.politique .timeline .arrow {
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: var(--jaune);
+  transition: 0.3s;
+  font-size: 26px;
+}
+
+.politique .timeline .arrow:hover {
+  color: var(--vert);
+}
+
+.politique .slide-container {
+  flex: 1;
+  min-height: 450px;
+  padding-right: 40px;  /* pousse encore plus vers la droite */
+}
+
+.politique .slide {
+  display: none;
+  animation: fadePolitique 0.6s ease-in-out;
+}
+
+.politique .slide.active {
+  display: block;
+}
+
+.politique .slide p {
+  font-size: 17px;
+  line-height: 1.8;
+  margin-bottom: 25px;
+  color: #fff;
+  line-height: 1.5; 
+}
+
+.politique .slide .images {
+  display: flex;
+  gap: 30px;            /* espace entre les images */
+  margin-bottom: 70px;
+}
+
+.politique .slide .images img {
+  width: 280px;         /* images plus grandes (avant 220px) */
+  border-radius: 14px;
+  object-fit: cover;
+}
+
+/* Animation spécifique à Politique */
+@keyframes fadePolitique {
+  from { opacity: 0; transform: translateY(20px); }
+  to   { opacity: 1; transform: translateY(0); }
+}

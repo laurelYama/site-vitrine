@@ -1,0 +1,18 @@
+:root {
+  --vert: rgba(1, 141, 54, 1);
+  --jaune: rgba(255, 212, 12, 1);
+  --bleu: rgba(29, 67, 148, 1);
+  --blanc: rgba(255, 255, 255, 1);
+  --futura-font-family: "Futura PT", Helvetica;
+  --futura-font-weight: 700;
+  --futura-font-size: 12px;
+  --futura-letter-spacing: 0px;
+  --futura-line-height: normal;
+  --futura-font-style: normal;
+  --avenir-font-family: "Avenir LT Pro", Helvetica;
+  --avenir-font-weight: 400;
+  --avenir-font-size: 12px;
+  --avenir-letter-spacing: 0px;
+  --avenir-line-height: normal;
+  --avenir-font-style: normal;
+}
